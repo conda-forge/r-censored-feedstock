@@ -3,7 +3,7 @@
 
 package:
   name: r-censored
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: ecf01a12f6a98dc9cf41d2b7536d4dbc72c5bac60e9fba6ce15326320ef3cdd3
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
